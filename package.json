@@ -1,0 +1,14 @@
+{
+  "name": "kutiflix-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KutiFlix şablonu — bağlantısız, sağlayıcı tabanlı medya arayüzü",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

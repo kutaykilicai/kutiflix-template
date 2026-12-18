@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.kutiflix" name="Kutiflix (şablon)" version="0.1.0" provider-name="Kutiflix">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="tr_TR">Kutiflix şablonu — sağlayıcı tabanlı, bağlantısız iskelet</summary>
+        <description lang="tr_TR">İçerik kaynağı resources/lib/provider.py içindeki Provider arayüzü üzerinden bağlanır.</description>
+        <platform>all</platform>
+        <license>MIT</license>
+    </extension>
+</addon>
